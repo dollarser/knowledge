@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "version": "3.0.0",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "usage_policy": {
     "mode": "candidate_only",
     "automatic_replacement": false,
@@ -1949,6 +1949,22 @@
       "facts_ref": {
         "file": "model-facts.json",
         "entity_id": "entity-121"
+      }
+    },
+    {
+      "id": "entity-122",
+      "standard": "oMLX",
+      "misnomers": [
+        "OMNX",
+        "OMLX",
+        "omlx"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-122"
       }
     }
   ],

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "provenance": {
     "origin": "Existing official research, confirmed by user in this chat; migrated without new factual verification.",
     "source_documents": [
@@ -1694,6 +1694,22 @@
       "source_attachment_status": "official_identity_and_scope_verified",
       "last_research_at": "2026-11-29",
       "verification_scope": "联网检索核实品牌归属、产品定位与常见 ASR 同音误听。"
+    },
+    {
+      "id": "entity-122",
+      "name": "oMLX",
+      "research_assertions": {
+        "vendor": "jundot/omlx 开源社区 (GitHub)",
+        "category": "Apple Silicon Mac 本地 MLX 模型推理服务",
+        "note": "基于 Apple MLX 框架的高性能本地大模型推理服务，支持 SSD 持久化 KV Cache 与 OpenAI/Anthropic 兼容接口；口播谈及 Mac 本地跑 Qwen 122B 时易被 ASR 误听为 OMNX。"
+      },
+      "official_sources": [
+        "https://github.com/jundot/omlx",
+        "https://omlx.ai/"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-11-30",
+      "verification_scope": "联网核实项目名称、Apple Silicon MLX 定位与常见 ASR 误听。"
     }
   ],
   "merged_entity_ids": {
