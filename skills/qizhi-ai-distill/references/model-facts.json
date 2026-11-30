@@ -1710,6 +1710,52 @@
       "source_attachment_status": "official_identity_and_scope_verified",
       "last_research_at": "2026-11-30",
       "verification_scope": "联网核实项目名称、Apple Silicon MLX 定位与常见 ASR 误听。"
+    },
+    {
+      "id": "entity-123",
+      "name": "Claude Fable 5.2",
+      "research_assertions": {
+        "vendor": "Anthropic",
+        "category": "长程推理与智能体前沿大模型",
+        "note": "Anthropic 于 2026 年 11 月发布的前沿大模型，专攻长程技术研发、多步深度研究与复杂 Agent 工作流；ASR 偶将 Fable 误听为飞豹。"
+      },
+      "official_sources": [
+        "https://www.anthropic.com/",
+        "https://claude.com/"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-11-30",
+      "verification_scope": "联网核实官方模型名称、厂商归属、产品定位与常见口播/ASR 误听。"
+    },
+    {
+      "id": "entity-124",
+      "name": "Gemini 4 Neon",
+      "research_assertions": {
+        "vendor": "Google DeepMind",
+        "category": "均衡型编码与智能体前沿大模型",
+        "note": "Google Gemini 4 系列中定位介于 Hydrogen（轻量快速）与 Carbon（重度长程分析）之间的均衡旗舰，具备 1M 统一上下文窗口，专为复杂编程与多轮工具调用设计。"
+      },
+      "official_sources": [
+        "https://deepmind.google/"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-11-30",
+      "verification_scope": "联网核实官方模型名称、厂商归属、产品定位与常见口播/ASR 误听。"
+    },
+    {
+      "id": "entity-125",
+      "name": "Gemini 4 Carbon",
+      "research_assertions": {
+        "vendor": "Google DeepMind",
+        "category": "重度长程分析前沿大模型",
+        "note": "Google Gemini 4 系列中面向最重度、长程分析任务的旗舰档位，与 Hydrogen、Neon 共同构成 Gemini 4 家族。"
+      },
+      "official_sources": [
+        "https://deepmind.google/"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-11-30",
+      "verification_scope": "联网核实官方模型名称、厂商归属、产品定位与常见口播/ASR 误听。"
     }
   ],
   "merged_entity_ids": {

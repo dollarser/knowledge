@@ -1966,6 +1966,53 @@
         "file": "model-facts.json",
         "entity_id": "entity-122"
       }
+    },
+    {
+      "id": "entity-123",
+      "standard": "Claude Fable 5.2",
+      "misnomers": [
+        "Fable 5.2",
+        "飞豹五点二",
+        "Claude Fable"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-123"
+      }
+    },
+    {
+      "id": "entity-124",
+      "standard": "Gemini 4 Neon",
+      "misnomers": [
+        "gemini-4-neon",
+        "Neon",
+        "Gemini 4 Neon Extra High"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-124"
+      }
+    },
+    {
+      "id": "entity-125",
+      "standard": "Gemini 4 Carbon",
+      "misnomers": [
+        "Carbon",
+        "gemini-4-carbon"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-125"
+      }
     }
   ],
   "ambiguity_notes": {
