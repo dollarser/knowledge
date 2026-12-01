@@ -61,7 +61,8 @@
         "沃克巴蒂",
         "沃克巴的",
         "Moco Body",
-        "Workbot"
+        "Workbot",
+        "workbuddy"
       ],
       "context_required": true,
       "verification_status": "candidate_requires_per_occurrence_confirmation",
@@ -153,7 +154,10 @@
         "Mini H3",
         "H3视频模型",
         "H3",
-        "h3"
+        "h3",
+        "海螺H3",
+        "海螺3.0",
+        "Hailuo 3"
       ],
       "context_required": true,
       "verification_status": "candidate_requires_per_occurrence_confirmation",
@@ -1889,23 +1893,6 @@
       }
     },
     {
-      "id": "entity-118",
-      "standard": "MiniMax H3",
-      "misnomers": [
-        "H3",
-        "海螺H3",
-        "海螺3.0",
-        "Hailuo 3"
-      ],
-      "context_required": true,
-      "verification_status": "verified_entity",
-      "auto_apply": false,
-      "facts_ref": {
-        "file": "model-facts.json",
-        "entity_id": "entity-118"
-      }
-    },
-    {
       "id": "entity-119",
       "standard": "MAGI-2",
       "misnomers": [
@@ -1934,21 +1921,6 @@
       "facts_ref": {
         "file": "model-facts.json",
         "entity_id": "entity-120"
-      }
-    },
-    {
-      "id": "entity-121",
-      "standard": "WorkBuddy",
-      "misnomers": [
-        "workbuddy",
-        "Work Buddy"
-      ],
-      "context_required": true,
-      "verification_status": "verified_entity",
-      "auto_apply": false,
-      "facts_ref": {
-        "file": "model-facts.json",
-        "entity_id": "entity-121"
       }
     },
     {
@@ -2013,6 +1985,82 @@
         "file": "model-facts.json",
         "entity_id": "entity-125"
       }
+    },
+    {
+      "id": "entity-126",
+      "standard": "一见AI",
+      "misnomers": [
+        "一见AI",
+        "一见 AI"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-126"
+      }
+    },
+    {
+      "id": "entity-127",
+      "standard": "T3 Code",
+      "misnomers": [
+        "T3 Code",
+        "T3Code"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-127"
+      }
+    },
+    {
+      "id": "entity-128",
+      "standard": "OpenSpec",
+      "misnomers": [
+        "OpenSpec",
+        "Open Spec"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-128"
+      }
+    },
+    {
+      "id": "entity-129",
+      "standard": "PU口袋校园",
+      "misnomers": [
+        "PU口袋校园",
+        "PU 口袋校园",
+        "Pocket University"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-129"
+      }
+    },
+    {
+      "id": "entity-130",
+      "standard": "连连AI",
+      "misnomers": [
+        "连连AI",
+        "连连 AI"
+      ],
+      "context_required": true,
+      "verification_status": "candidate_requires_per_occurrence_confirmation",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-130"
+      }
     }
   ],
   "ambiguity_notes": {
@@ -2020,6 +2068,9 @@
     "龙链": "分别核对是否在讲 LangChain 应用框架，或 LangSmith 追踪、评测。",
     "Muse": "Muse Code、Muse Spark 和未确认的浏览器扩展分别核对，不能用同音把它们并成一个产品。",
     "小 V / 小微": "核微信产品入口与具体语境，勿把小微企业、商户或其他助手改成产品名称。",
-    "Hermes / Harness": "Hermes Agent、Hermes 模型与作为通用架构的 Harness 有别。只有明确 DeepSeek 项目语境才考虑 DeepSeek Harness。"
+    "Hermes / Harness": "Hermes Agent、Hermes 模型与作为通用架构的 Harness 有别。只有明确 DeepSeek 项目语境才考虑 DeepSeek Harness。",
+    "一见AI": "按桌面视觉客服语境确认，避免混入同名工程影像产品。",
+    "苏大天宫 / PU口袋校园": "PU口袋校园是产品名；公司及园区运营方另按当场语境核对。",
+    "H3": "单独出现 H3 时按厂商和多模态视频语境核对。"
   }
 }

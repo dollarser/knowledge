@@ -8,11 +8,11 @@
 | --- | --- | --- |
 | GPT-6 Astra | Astra, GPT6 Astra, GPT-6 Astra, 阿斯特拉, GPT Astra | `entity-001` |
 | GPT-6.1 Sol | Soul 6.1, Sol 6.1, GPT-6.1 Sol, GPT6.1 Sol, Sol6.1, Soul6.1, GPT 6.1, GPT-6.1 | `entity-002` |
-| WorkBuddy | Workbody, Work body, 我个巴迪, Work Buddy, WorkBuddy, 沃克巴蒂, 沃克巴的, Moco Body, Workbot | `entity-003` |
+| WorkBuddy | Workbody, Work body, 我个巴迪, Work Buddy, WorkBuddy, 沃克巴蒂, 沃克巴的, Moco Body, Workbot, workbuddy | `entity-003` |
 | Seedance | Candice, Cense, Cdance, C-dance, C dance, 西单士, CDS, Cinema 2.5, Cinema2.5, Candice2.0, Candice2.5, Cdance2.0, Cdance2.5, CDNS, Cetus 2.5, Cetus2.5, C-dance 2.5, C Dance2.5, C Dance 2.5, SD, SD2.0, SD 2.0, SD2.5, SD 2.5, Seedance, Seedance 2.0, Seedance 2.5 | `entity-004` |
 | LiblibAI (哩布哩布) | 利普, 荔浦 | `entity-005` |
 | RunningHub | RunningCap, Running Cup, running hub | `entity-006` |
-| MiniMax H3 | minimax h3, Minimax H3, mini H3, Mini H3, H3视频模型, H3, h3 | `entity-007` |
+| MiniMax H3 | minimax h3, Minimax H3, mini H3, Mini H3, H3视频模型, H3, h3, 海螺H3, 海螺3.0, Hailuo 3 | `entity-007` |
 | DeepSeek Harness (DSH) | DSH, DeepSeek Cardenas, DeepSeek HANIS, DSH插件, DeepSeek Harness | `entity-008` |
 | LangGraph | long graph, LongGraph, 浪图, Naggraph, naggraph | `entity-009` |
 | Dola | Dolla | `entity-011` |
@@ -115,6 +115,18 @@
 | MiniMind (轻量级开源大模型教学原型) | MiniM, Mini Mind, Mini-Mind | `entity-110` |
 | Ekko Studio (开源多智能体统一工作台) | EKKO Studio, EKKO, Ekko, 一口 Studio, 一口 | `entity-112` |
 | Stable Diffusion | Stable Diffusion, SD, SD2.0, SD 2.0 | `entity-116` |
+| 即梦 | 极梦, 吉梦, 即梦AI, Dreamina | `entity-117` |
+| MAGI-2 | Magi2, MAGI2, 马吉2 | `entity-119` |
+| ChatCut | Chatcut, chat cut | `entity-120` |
+| oMLX | OMNX, OMLX, omlx | `entity-122` |
+| Claude Fable 5.2 | Fable 5.2, 飞豹五点二, Claude Fable | `entity-123` |
+| Gemini 4 Neon | gemini-4-neon, Neon, Gemini 4 Neon Extra High | `entity-124` |
+| Gemini 4 Carbon | Carbon, gemini-4-carbon | `entity-125` |
+| 一见AI | 一见AI, 一见 AI | `entity-126` |
+| T3 Code | T3 Code, T3Code | `entity-127` |
+| OpenSpec | OpenSpec, Open Spec | `entity-128` |
+| PU口袋校园 | PU口袋校园, PU 口袋校园, Pocket University | `entity-129` |
+| 连连AI | 连连AI, 连连 AI | `entity-130` |
 
 ## 容易混淆的口播
 
@@ -123,6 +135,9 @@
 - **Muse**：Muse Code、Muse Spark 和未确认的浏览器扩展分别核对，不能用同音把它们并成一个产品。
 - **小 V / 小微**：核微信产品入口与具体语境，勿把小微企业、商户或其他助手改成产品名称。
 - **Hermes / Harness**：Hermes Agent、Hermes 模型与作为通用架构的 Harness 有别。只有明确 DeepSeek 项目语境才考虑 DeepSeek Harness。
+- **一见AI**：按桌面视觉客服语境确认，避免混入同名工程影像产品。
+- **苏大天宫 / PU口袋校园**：PU口袋校园是产品名；公司及园区运营方另按当场语境核对。
+- **H3**：单独出现 H3 时按厂商和多模态视频语境核对。
 
 不得仅因不熟悉新型号就改成旧型号；也不得仅因已知产品存在就强配同音词。数字、版本和通用英文单词尤其需要当场证据。
 背景解释和延伸建议只进入正文及台账，不回写为参与者原话。

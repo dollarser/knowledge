@@ -104,7 +104,10 @@
       "source_attachment_status": "official_vendor_and_product_scope_verified",
       "last_research_at": "2026-11-11",
       "comparison_status": "Inherited positioning/superlatives are research wording, not a new benchmark verification.",
-      "verification_scope": "本次核实腾讯出品与全场景AI办公工作台定位；不据此认证直播中的报价、交付工期、私有化方案或全部功能。"
+      "verification_scope": "本次核实腾讯出品与全场景AI办公工作台定位；不据此认证直播中的报价、交付工期、私有化方案或全部功能。",
+      "historical_sources_unconfirmed": [
+        "https://workbuddy.ai/"
+      ]
     },
     {
       "id": "entity-004",
@@ -154,13 +157,15 @@
       "name": "MiniMax H3",
       "research_assertions": {
         "vendor": "MiniMax",
-        "category": "主流开源视频生成模型",
-        "note": "MiniMax官方主流开源视频模型，支持消费级显卡（如RTX 4090 40多G显存）本地量化部署；本身即为主流开源规范名称，不用改写为海螺"
+        "category": "多模态视频生成模型",
+        "note": "官方名称为 MiniMax H3。官方发布了开源版本，模型可生成带原生立体声音频的视频。"
       },
-      "official_sources": [],
-      "source_attachment_status": "pending_original_research_links",
-      "last_research_at": "2026-11-03T14:44:00+08:00",
-      "comparison_status": "Inherited positioning/superlatives are research wording, not a new benchmark verification."
+      "official_sources": [
+        "https://www.minimax.io/news/minimax-h3-open-source",
+        "https://www.minimax.io/blog/minimax-h3"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-11-30"
     },
     {
       "id": "entity-008",
@@ -1636,21 +1641,6 @@
       "verification_scope": "联网检索核实品牌归属、产品定位与常见 ASR 同音误听。"
     },
     {
-      "id": "entity-118",
-      "name": "MiniMax H3",
-      "research_assertions": {
-        "vendor": "MiniMax (稀宇科技 / 海螺AI)",
-        "category": "全模态视频生成大模型",
-        "note": "MiniMax 推出的新一代全模态视频生成与编辑模型（Hailuo 3 / 海螺视频 3.0），支持原生立体声视听同步与多模态参考输入；口播常简称为“H3”。"
-      },
-      "official_sources": [
-        "https://hailuoai.video/"
-      ],
-      "source_attachment_status": "official_identity_and_scope_verified",
-      "last_research_at": "2026-11-29",
-      "verification_scope": "联网检索核实品牌归属、产品定位与常见 ASR 同音误听。"
-    },
-    {
       "id": "entity-119",
       "name": "MAGI-2",
       "research_assertions": {
@@ -1675,21 +1665,6 @@
       },
       "official_sources": [
         "https://chatcut.io/"
-      ],
-      "source_attachment_status": "official_identity_and_scope_verified",
-      "last_research_at": "2026-11-29",
-      "verification_scope": "联网检索核实品牌归属、产品定位与常见 ASR 同音误听。"
-    },
-    {
-      "id": "entity-121",
-      "name": "WorkBuddy",
-      "research_assertions": {
-        "vendor": "腾讯 (Tencent)",
-        "category": "桌面级 AI Agent 工作台",
-        "note": "腾讯推出的全能桌面级 AI Agent 与办公协同工作台，支持多智能体拆解执行办公任务；企业内常被拿来与自建云端工作台对比。"
-      },
-      "official_sources": [
-        "https://workbuddy.ai/"
       ],
       "source_attachment_status": "official_identity_and_scope_verified",
       "last_research_at": "2026-11-29",
@@ -1756,6 +1731,69 @@
       "source_attachment_status": "official_identity_and_scope_verified",
       "last_research_at": "2026-11-30",
       "verification_scope": "联网核实官方模型名称、厂商归属、产品定位与常见口播/ASR 误听。"
+    },
+    {
+      "id": "entity-126",
+      "name": "一见AI",
+      "research_assertions": {
+        "category": "桌面视觉客服工具",
+        "note": "官方指南介绍通过界面视觉识别与系统操作接入聊天客户端，用于自动回复和聊天整理。"
+      },
+      "official_sources": [
+        "https://github.com/lijiuke-afk/yijian-ai"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-11-30"
+    },
+    {
+      "id": "entity-127",
+      "name": "T3 Code",
+      "research_assertions": {
+        "category": "编程智能体工作台",
+        "note": "用于管理 Claude Code、Codex 等编程智能体会话。功能与遥测行为按具体版本另核。"
+      },
+      "official_sources": [
+        "https://github.com/pingdotgg/t3code"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-11-30"
+    },
+    {
+      "id": "entity-128",
+      "name": "OpenSpec",
+      "research_assertions": {
+        "category": "规格驱动开发工具",
+        "note": "为 AI 编程助手组织变更提案、规格、任务和归档。"
+      },
+      "official_sources": [
+        "https://github.com/Fission-AI/OpenSpec"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-11-30"
+    },
+    {
+      "id": "entity-129",
+      "name": "PU口袋校园",
+      "research_assertions": {
+        "category": "高校第二课堂平台",
+        "note": "由苏州天宫数字科技有限公司自主开发。"
+      },
+      "official_sources": [
+        "https://www.pocketuni.cn/index.html"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-11-30"
+    },
+    {
+      "id": "entity-130",
+      "name": "连连AI",
+      "research_assertions": {
+        "category": "Agent 社交小程序候选",
+        "note": "DB184 留存弹幕物理第 67、77、79 行和 DB185 第 334、337 行出现该名称。官方入口、运营主体和创作者姓名待核。"
+      },
+      "official_sources": [],
+      "source_attachment_status": "session_evidence_only_pending_official_source",
+      "last_research_at": "2026-11-30"
     }
   ],
   "merged_entity_ids": {
@@ -1763,9 +1801,13 @@
     "entity-111": "entity-038",
     "entity-113": "entity-058",
     "entity-114": "entity-004",
-    "entity-115": "entity-003"
+    "entity-115": "entity-003",
+    "entity-121": "entity-003",
+    "entity-118": "entity-007"
   },
   "historical_id_notes": {
-    "entity-114": "该 ID 曾在 e6b289f 表示 Stable Diffusion，从 39c4f61 起用于 Seedance。查旧记录时按提交版本和原语境判定；Stable Diffusion 的现行 ID 为 entity-116。"
+    "entity-114": "该 ID 曾在 e6b289f 表示 Stable Diffusion，从 39c4f61 起用于 Seedance。查旧记录时按提交版本和原语境判定；Stable Diffusion 的现行 ID 为 entity-116。",
+    "entity-121": "旧条目使用 workbuddy.ai；本次未确认该域名与腾讯产品的关系，正式来源采用腾讯云产品页及该页直链的 workbuddy.cn。",
+    "entity-118": "同指 MiniMax H3。旧记录的“海螺3.0”仅保留为转写候选；旧 entity-007 中 RTX 4090 显存与部署推断缺少对应依据。"
   }
 }

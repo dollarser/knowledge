@@ -103,12 +103,14 @@
 ## MiniMax H3
 
 - ID：`entity-007`
-- 调研时间：2026-11-03T14:44:00+08:00
-- 来源记录：pending_original_research_links
+- 调研时间：2026-11-30
+- 来源记录：official_identity_and_scope_verified
 
 - vendor：MiniMax
-- category：主流开源视频生成模型
-- note：MiniMax官方主流开源视频模型，支持消费级显卡（如RTX 4090 40多G显存）本地量化部署；本身即为主流开源规范名称，不用改写为海螺
+- category：多模态视频生成模型
+- note：官方名称为 MiniMax H3。官方发布了开源版本，模型可生成带原生立体声音频的视频。
+- 官方来源："https://www.minimax.io/news/minimax-h3-open-source"
+- 官方来源："https://www.minimax.io/blog/minimax-h3"
 
 ## DeepSeek Harness (DSH)
 
@@ -1170,6 +1172,134 @@
 - note：本地优先的开源多智能体统一工作台（Multi-Agent AI Workspace），提供单屏控制面板无缝接入Claude Code、Codex、Hermes Agent等多种智能体运行时，支持多智能体协同对话、文件系统直接操作与可视化审核门禁；易被口播拼读误识为一口Studio或EKKO。
 - 官方来源："https://github.com/Ekko-AI/ekko-studio"
 
+## 即梦
+
+- ID：`entity-117`
+- 调研时间：2026-11-29
+- 来源记录：official_identity_and_scope_verified
+
+- vendor：字节跳动 (ByteDance)
+- category：AI绘画与AI视频生成平台
+- note：字节跳动旗下即梦 AI（海外版为 Dreamina / 集成于 CapCut），中文理解与对白视频表现较强；ASR 极易同音误听为“极梦”。
+- 官方来源："https://jimeng.jianying.com/"
+
+## MAGI-2
+
+- ID：`entity-119`
+- 调研时间：2026-11-29
+- 来源记录：official_identity_and_scope_verified
+
+- vendor：Sand.ai
+- category：多模态视频生成大模型
+- note：Sand.ai 推出的多模态视频生成模型，支持 1080p 原生音视频同步生成与多参考控制，但高并发下对算力消耗较大。
+- 官方来源："https://sand.ai/"
+
+## ChatCut
+
+- ID：`entity-120`
+- 调研时间：2026-11-29
+- 来源记录：official_identity_and_scope_verified
+
+- vendor：ChatCut
+- category：自然语言驱动 AI 视频剪辑工具
+- note：支持通过文本转录稿与自然语言指令直接剪辑口播/广告视频的 AI 剪辑工具，常被口播提及用于批量素材初剪。
+- 官方来源："https://chatcut.io/"
+
+## oMLX
+
+- ID：`entity-122`
+- 调研时间：2026-11-30
+- 来源记录：official_identity_and_scope_verified
+
+- vendor：jundot/omlx 开源社区 (GitHub)
+- category：Apple Silicon Mac 本地 MLX 模型推理服务
+- note：基于 Apple MLX 框架的高性能本地大模型推理服务，支持 SSD 持久化 KV Cache 与 OpenAI/Anthropic 兼容接口；口播谈及 Mac 本地跑 Qwen 122B 时易被 ASR 误听为 OMNX。
+- 官方来源："https://github.com/jundot/omlx"
+- 官方来源："https://omlx.ai/"
+
+## Claude Fable 5.2
+
+- ID：`entity-123`
+- 调研时间：2026-11-30
+- 来源记录：official_identity_and_scope_verified
+
+- vendor：Anthropic
+- category：长程推理与智能体前沿大模型
+- note：Anthropic 于 2026 年 11 月发布的前沿大模型，专攻长程技术研发、多步深度研究与复杂 Agent 工作流；ASR 偶将 Fable 误听为飞豹。
+- 官方来源："https://www.anthropic.com/"
+- 官方来源："https://claude.com/"
+
+## Gemini 4 Neon
+
+- ID：`entity-124`
+- 调研时间：2026-11-30
+- 来源记录：official_identity_and_scope_verified
+
+- vendor：Google DeepMind
+- category：均衡型编码与智能体前沿大模型
+- note：Google Gemini 4 系列中定位介于 Hydrogen（轻量快速）与 Carbon（重度长程分析）之间的均衡旗舰，具备 1M 统一上下文窗口，专为复杂编程与多轮工具调用设计。
+- 官方来源："https://deepmind.google/"
+
+## Gemini 4 Carbon
+
+- ID：`entity-125`
+- 调研时间：2026-11-30
+- 来源记录：official_identity_and_scope_verified
+
+- vendor：Google DeepMind
+- category：重度长程分析前沿大模型
+- note：Google Gemini 4 系列中面向最重度、长程分析任务的旗舰档位，与 Hydrogen、Neon 共同构成 Gemini 4 家族。
+- 官方来源："https://deepmind.google/"
+
+## 一见AI
+
+- ID：`entity-126`
+- 调研时间：2026-11-30
+- 来源记录：official_identity_and_scope_verified
+
+- category：桌面视觉客服工具
+- note：官方指南介绍通过界面视觉识别与系统操作接入聊天客户端，用于自动回复和聊天整理。
+- 官方来源："https://github.com/lijiuke-afk/yijian-ai"
+
+## T3 Code
+
+- ID：`entity-127`
+- 调研时间：2026-11-30
+- 来源记录：official_identity_and_scope_verified
+
+- category：编程智能体工作台
+- note：用于管理 Claude Code、Codex 等编程智能体会话。功能与遥测行为按具体版本另核。
+- 官方来源："https://github.com/pingdotgg/t3code"
+
+## OpenSpec
+
+- ID：`entity-128`
+- 调研时间：2026-11-30
+- 来源记录：official_identity_and_scope_verified
+
+- category：规格驱动开发工具
+- note：为 AI 编程助手组织变更提案、规格、任务和归档。
+- 官方来源："https://github.com/Fission-AI/OpenSpec"
+
+## PU口袋校园
+
+- ID：`entity-129`
+- 调研时间：2026-11-30
+- 来源记录：official_identity_and_scope_verified
+
+- category：高校第二课堂平台
+- note：由苏州天宫数字科技有限公司自主开发。
+- 官方来源："https://www.pocketuni.cn/index.html"
+
+## 连连AI
+
+- ID：`entity-130`
+- 调研时间：2026-11-30
+- 来源记录：session_evidence_only_pending_official_source
+
+- category：Agent 社交小程序候选
+- note：DB184 留存弹幕物理第 67、77、79 行和 DB185 第 334、337 行出现该名称。官方入口、运营主体和创作者姓名待核。
+
 ## 已合并实体 ID
 
 - `entity-107` → `entity-008`
@@ -1177,6 +1307,10 @@
 - `entity-113` → `entity-058`
 - `entity-114` → `entity-004`
 - `entity-115` → `entity-003`
+- `entity-121` → `entity-003`
+- `entity-118` → `entity-007`
 
 - `entity-114` 的历史记录：该 ID 曾在 e6b289f 表示 Stable Diffusion，从 39c4f61 起用于 Seedance。查旧记录时按提交版本和原语境判定；Stable Diffusion 的现行 ID 为 entity-116。
+- `entity-121` 的历史记录：旧条目使用 workbuddy.ai；本次未确认该域名与腾讯产品的关系，正式来源采用腾讯云产品页及该页直链的 workbuddy.cn。
+- `entity-118` 的历史记录：同指 MiniMax H3。旧记录的“海螺3.0”仅保留为转写候选；旧 entity-007 中 RTX 4090 显存与部署推断缺少对应依据。
 
