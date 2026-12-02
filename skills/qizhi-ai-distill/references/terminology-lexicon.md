@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | GPT-6 Astra | Astra, GPT6 Astra, GPT-6 Astra, 阿斯特拉, GPT Astra | `entity-001` |
 | GPT-6.1 Sol | Soul 6.1, Sol 6.1, GPT-6.1 Sol, GPT6.1 Sol, Sol6.1, Soul6.1, GPT 6.1, GPT-6.1 | `entity-002` |
-| WorkBuddy | Workbody, Work body, 我个巴迪, Work Buddy, WorkBuddy, 沃克巴蒂, 沃克巴的, Moco Body, Workbot, workbuddy | `entity-003` |
+| WorkBuddy | Workbody, Work body, 我个巴迪, Work Buddy, WorkBuddy, 沃克巴蒂, 沃克巴的, Moco Body, Workbot, workbuddy, workbody, workbuudy | `entity-003` |
 | Seedance | Candice, Cense, Cdance, C-dance, C dance, 西单士, CDS, Cinema 2.5, Cinema2.5, Candice2.0, Candice2.5, Cdance2.0, Cdance2.5, CDNS, Cetus 2.5, Cetus2.5, C-dance 2.5, C Dance2.5, C Dance 2.5, SD, SD2.0, SD 2.0, SD2.5, SD 2.5, Seedance, Seedance 2.0, Seedance 2.5 | `entity-004` |
 | LiblibAI (哩布哩布) | 利普, 荔浦 | `entity-005` |
 | RunningHub | RunningCap, Running Cup, running hub | `entity-006` |
@@ -55,10 +55,10 @@
 | ESP32 / ESP32-C3 / ESP32-S3 | ESP32, esp32, ES三二, ESP32-C3, ESP32-S3, C3, S3 | `entity-048` |
 | Remotion | Remotion Studio, Remotion, remotion | `entity-049` |
 | Baidu Comate | 度友, Comate, 文心快码 | `entity-050` |
-| REA (Reverse Engineer Anything) | REA, R E A, rea, Reverse Engineer Anything | `entity-051` |
+| REA (Reverse Engineer Anything) | REA, R E A, rea, Reverse Engineer Anything, 二 EA, 二EA | `entity-051` |
 | Meta Muse (Muse Code / Muse Spark) | Muse, Muse Code, Muse Spark, Meta Muse, 慕斯, mate Muse | `entity-052` |
 | TeleAgent (中国电信星辰智能体) | 泰勒agent, 泰勒Agent, 泰勒智能体, 新成智能体, 电信智新成智能体, 电信新成, TeleAgent, Teleagent, 星辰智能体 | `entity-053` |
-| xAI Grok / Grokbot | Googlebot, Grok, Grok bot, GrokBot, Grokbot, GroupBot, 格罗克bot, 郭克bot | `entity-054` |
+| xAI Grok / Grokbot | Googlebot, Grok, Grok bot, GrokBot, Grokbot, GroupBot, 格罗克bot, 郭克bot, Grotbot, Grotex | `entity-054` |
 | 微信 AI 小V (WeChat AI Xiaov) | AI小微, 微信小微, AI 小微, 微信小V, AI小V, 小V | `entity-055` |
 | ima.copilot (腾讯 ima 知识库) | IMA, ima, 爱玛, 艾玛, IMA知识库, 腾讯ima, ima.copilot | `entity-056` |
 | RSI (Recursive Self-Improvement / 递归自我递进学习) | RPL, RSI, 自我递进, 物理AI自我迭代, 自我迭代学习 | `entity-057` |
@@ -76,7 +76,7 @@
 | Amazon Textract | AWSTessxtra, AWS Textract | `entity-069` |
 | AionLabs: Aion 3.5 | AION-3.5, AI/no-LABS, aion, labs3.5 | `entity-070` |
 | ChatHub | ChatHub网站DG | `entity-071` |
-| LibTV | LibtV, libtv, LabTV | `entity-072` |
+| LibTV | LibtV, libtv, LabTV, LiveTV | `entity-072` |
 | 销帮帮 | 肖邦邦 | `entity-073` |
 | PentAGI | pentAGI | `entity-074` |
 | auth.md | Azuris.md, azure’s.md | `entity-075` |
@@ -103,7 +103,7 @@
 | Milvus | Milvus, milvus | `entity-096` |
 | pgvector | pgvector, PGVector | `entity-097` |
 | Pinecone | Pinecone, pinecone | `entity-098` |
-| OPC (One Person Company / 一人公司) | OBC, OPB, 一人公司, 超级个体, O P C | `entity-100` |
+| OPC (One Person Company / 一人公司) | OBC, OPB, 一人公司, 超级个体, O P C, 艺人公司 | `entity-100` |
 | GEM (Generative Engine Marketing / 生成式引擎营销) | JM, GEN, 生成式引擎营销, AI搜索营销, G E M | `entity-101` |
 | ByteDance Seed (字节跳动语音大模型) | C特, 四德, Seed模型, Seed-ASR, Seed语音, Seed底模 | `entity-102` |
 | Coze (扣子 / 字节跳动 AI Agent 平台) | 扣扣子, 抠子, 扣子企业版, Coze.cn | `entity-103` |
@@ -127,6 +127,16 @@
 | OpenSpec | OpenSpec, Open Spec | `entity-128` |
 | PU口袋校园 | PU口袋校园, PU 口袋校园, Pocket University | `entity-129` |
 | 连连AI | 连连AI, 连连 AI | `entity-130` |
+| Google Antigravity | Antigravity, 反重力, Google Antigravity | `entity-131` |
+| Ozon | Ozon, O种, 欧种, Ozon Global | `entity-132` |
+| NVIDIA L40S | L40S, NVIDIA L40S, L40 | `entity-133` |
+| NVIDIA L20 | L20, NVIDIA L20 | `entity-134` |
+| 齐鲁云采 | 齐鲁云采, 齐鲁云产 | `entity-135` |
+| 广联达 (Glodon) | 广联达, Glodon | `entity-136` |
+| 妙手ERP | 妙手, 妙手ERP | `entity-137` |
+| 旺店通 | 旺店通, WDT | `entity-138` |
+| Capgemini (凯捷) | 凯捷, Capgemini | `entity-139` |
+| 汉得信息 | 汉得, 汉得信息 | `entity-140` |
 
 ## 容易混淆的口播
 

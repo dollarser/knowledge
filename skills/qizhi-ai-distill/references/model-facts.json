@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "provenance": {
     "origin": "Existing official research, confirmed by user in this chat; migrated without new factual verification.",
     "source_documents": [
@@ -1794,6 +1794,142 @@
       "official_sources": [],
       "source_attachment_status": "session_evidence_only_pending_official_source",
       "last_research_at": "2026-11-30"
+    },
+    {
+      "id": "entity-131",
+      "name": "Google Antigravity",
+      "research_assertions": {
+        "category": "Agentic AI IDE 与开发平台",
+        "note": "Google 推出的智能体开发平台，提供独立应用、VS Code / JetBrains 扩展与 CLI。DB186-187 第 705-708 行口播称为“Antigravity/反重力”。"
+      },
+      "official_sources": [
+        "https://antigravity.google/"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-132",
+      "name": "Ozon",
+      "research_assertions": {
+        "category": "俄罗斯综合跨境电商平台",
+        "note": "俄罗斯主流电商平台，面向中国卖家提供 Ozon Global 跨境入驻与 API 对接。DB186-187 中 ASR 常误识别为“O种”。"
+      },
+      "official_sources": [
+        "https://global.ozon.com",
+        "https://www.ozon.ru"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-133",
+      "name": "NVIDIA L40S",
+      "research_assertions": {
+        "category": "数据中心 GPU 加速卡",
+        "vram": "48 GB GDDR6 with ECC",
+        "note": "DB186-187 现场口述曾将该卡显存误称为 80 GB；NVIDIA 官方公开规格为 48 GB。"
+      },
+      "official_sources": [
+        "https://www.nvidia.com/en-gb/data-center/l40s/"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-134",
+      "name": "NVIDIA L20",
+      "research_assertions": {
+        "category": "数据中心 GPU 加速卡",
+        "vram": "48 GB GDDR6",
+        "note": "DB186-187 现场口述曾将该卡显存误称为 80 GB；HPE QuickSpecs 公开规格为 48 GB。"
+      },
+      "official_sources": [
+        "https://www.hpe.com/psnow/downloadDoc/NVIDIA%2BAccelerators%2Bfor%2BHPE%2BQuickSpecs-c04123180.pdf"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-135",
+      "name": "齐鲁云采",
+      "research_assertions": {
+        "category": "山东省政府采购网上商城",
+        "note": "面向山东省各级预算单位与供应商的政府采购网上交易平台。DB186-187 第 732 行 ASR 误识别为“齐鲁云产”。"
+      },
+      "official_sources": [
+        "http://www.ccgp-shandong.gov.cn/",
+        "https://ggzyjyzx.shandong.gov.cn/"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-136",
+      "name": "广联达 (Glodon)",
+      "research_assertions": {
+        "category": "建筑工程造价与施工软件平台",
+        "note": "国内工程造价算量、云计价 GCCP 与数字成本主流软件商。DB186-187 多次讨论其算量工具、加密锁及增值服务模式。"
+      },
+      "official_sources": [
+        "https://www.glodon.com",
+        "https://www.fwxgx.com"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-137",
+      "name": "妙手ERP",
+      "research_assertions": {
+        "category": "跨境/多平台电商 ERP 工具",
+        "note": "提供产品采集、一键上架、1688 拍单发货与仓储物流管理，支持 TikTok、Shopee、Ozon 等。DB186-187 第 2069-2071 行提及。"
+      },
+      "official_sources": [
+        "https://erp.91miaoshou.com/"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-138",
+      "name": "旺店通",
+      "research_assertions": {
+        "category": "国内及跨境电商 ERP / WMS 系统",
+        "note": "覆盖淘宝、京东、拼多多、抖音及跨境平台的电商订单与仓储管理系统。DB186-187 第 1204 行提及。"
+      },
+      "official_sources": [
+        "https://www.wangdian.cn"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-139",
+      "name": "Capgemini (凯捷)",
+      "research_assertions": {
+        "category": "全球企业咨询与数字化转型服务商",
+        "note": "总部位于法国的国际 IT 咨询与系统集成商。DB189 第 4335-4367 行多次与 BCG、Accenture、Deloitte Digital 并列讨论。"
+      },
+      "official_sources": [
+        "https://www.capgemini.com",
+        "https://www.capgemini.com/cn-zh"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-140",
+      "name": "汉得信息",
+      "research_assertions": {
+        "category": "企业数字化综合服务与 ERP 实施商",
+        "note": "上海汉得信息技术股份有限公司，主营 IT 咨询、ERP 实施与企业数字化产品。DB189 第 4359 行提及。"
+      },
+      "official_sources": [
+        "https://www.hand-china.com"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-02"
     }
   ],
   "merged_entity_ids": {

@@ -1300,6 +1300,112 @@
 - category：Agent 社交小程序候选
 - note：DB184 留存弹幕物理第 67、77、79 行和 DB185 第 334、337 行出现该名称。官方入口、运营主体和创作者姓名待核。
 
+## Google Antigravity
+
+- ID：`entity-131`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：Agentic AI IDE 与开发平台
+- note：Google 推出的智能体开发平台，提供独立应用、VS Code / JetBrains 扩展与 CLI。DB186-187 第 705-708 行口播称为“Antigravity/反重力”。
+- 官方来源："https://antigravity.google/"
+
+## Ozon
+
+- ID：`entity-132`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：俄罗斯综合跨境电商平台
+- note：俄罗斯主流电商平台，面向中国卖家提供 Ozon Global 跨境入驻与 API 对接。DB186-187 中 ASR 常误识别为“O种”。
+- 官方来源："https://global.ozon.com"
+- 官方来源："https://www.ozon.ru"
+
+## NVIDIA L40S
+
+- ID：`entity-133`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：数据中心 GPU 加速卡
+- vram：48 GB GDDR6 with ECC
+- note：DB186-187 现场口述曾将该卡显存误称为 80 GB；NVIDIA 官方公开规格为 48 GB。
+- 官方来源："https://www.nvidia.com/en-gb/data-center/l40s/"
+
+## NVIDIA L20
+
+- ID：`entity-134`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：数据中心 GPU 加速卡
+- vram：48 GB GDDR6
+- note：DB186-187 现场口述曾将该卡显存误称为 80 GB；HPE QuickSpecs 公开规格为 48 GB。
+- 官方来源："https://www.hpe.com/psnow/downloadDoc/NVIDIA%2BAccelerators%2Bfor%2BHPE%2BQuickSpecs-c04123180.pdf"
+
+## 齐鲁云采
+
+- ID：`entity-135`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：山东省政府采购网上商城
+- note：面向山东省各级预算单位与供应商的政府采购网上交易平台。DB186-187 第 732 行 ASR 误识别为“齐鲁云产”。
+- 官方来源："http://www.ccgp-shandong.gov.cn/"
+- 官方来源："https://ggzyjyzx.shandong.gov.cn/"
+
+## 广联达 (Glodon)
+
+- ID：`entity-136`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：建筑工程造价与施工软件平台
+- note：国内工程造价算量、云计价 GCCP 与数字成本主流软件商。DB186-187 多次讨论其算量工具、加密锁及增值服务模式。
+- 官方来源："https://www.glodon.com"
+- 官方来源："https://www.fwxgx.com"
+
+## 妙手ERP
+
+- ID：`entity-137`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：跨境/多平台电商 ERP 工具
+- note：提供产品采集、一键上架、1688 拍单发货与仓储物流管理，支持 TikTok、Shopee、Ozon 等。DB186-187 第 2069-2071 行提及。
+- 官方来源："https://erp.91miaoshou.com/"
+
+## 旺店通
+
+- ID：`entity-138`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：国内及跨境电商 ERP / WMS 系统
+- note：覆盖淘宝、京东、拼多多、抖音及跨境平台的电商订单与仓储管理系统。DB186-187 第 1204 行提及。
+- 官方来源："https://www.wangdian.cn"
+
+## Capgemini (凯捷)
+
+- ID：`entity-139`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：全球企业咨询与数字化转型服务商
+- note：总部位于法国的国际 IT 咨询与系统集成商。DB189 第 4335-4367 行多次与 BCG、Accenture、Deloitte Digital 并列讨论。
+- 官方来源："https://www.capgemini.com"
+- 官方来源："https://www.capgemini.com/cn-zh"
+
+## 汉得信息
+
+- ID：`entity-140`
+- 调研时间：2026-12-02
+- 来源记录：official_identity_and_scope_verified
+
+- category：企业数字化综合服务与 ERP 实施商
+- note：上海汉得信息技术股份有限公司，主营 IT 咨询、ERP 实施与企业数字化产品。DB189 第 4359 行提及。
+- 官方来源："https://www.hand-china.com"
+
 ## 已合并实体 ID
 
 - `entity-107` → `entity-008`

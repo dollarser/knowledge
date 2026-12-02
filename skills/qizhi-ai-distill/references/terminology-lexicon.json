@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "version": "3.0.0",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "usage_policy": {
     "mode": "candidate_only",
     "automatic_replacement": false,
@@ -62,7 +62,9 @@
         "沃克巴的",
         "Moco Body",
         "Workbot",
-        "workbuddy"
+        "workbuddy",
+        "workbody",
+        "workbuudy"
       ],
       "context_required": true,
       "verification_status": "candidate_requires_per_occurrence_confirmation",
@@ -901,7 +903,9 @@
         "REA",
         "R E A",
         "rea",
-        "Reverse Engineer Anything"
+        "Reverse Engineer Anything",
+        "二 EA",
+        "二EA"
       ],
       "context_required": true,
       "verification_status": "verified",
@@ -963,7 +967,9 @@
         "Grokbot",
         "GroupBot",
         "格罗克bot",
-        "郭克bot"
+        "郭克bot",
+        "Grotbot",
+        "Grotex"
       ],
       "context_required": true,
       "verification_status": "verified",
@@ -1279,7 +1285,8 @@
       "misnomers": [
         "LibtV",
         "libtv",
-        "LabTV"
+        "LabTV",
+        "LiveTV"
       ],
       "context_required": true,
       "verification_status": "candidate_requires_per_occurrence_confirmation",
@@ -1674,7 +1681,8 @@
         "OPB",
         "一人公司",
         "超级个体",
-        "O P C"
+        "O P C",
+        "艺人公司"
       ],
       "context_required": true,
       "verification_status": "candidate_requires_per_occurrence_confirmation",
@@ -2060,6 +2068,160 @@
       "facts_ref": {
         "file": "model-facts.json",
         "entity_id": "entity-130"
+      }
+    },
+    {
+      "id": "entity-131",
+      "standard": "Google Antigravity",
+      "misnomers": [
+        "Antigravity",
+        "反重力",
+        "Google Antigravity"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-131"
+      }
+    },
+    {
+      "id": "entity-132",
+      "standard": "Ozon",
+      "misnomers": [
+        "Ozon",
+        "O种",
+        "欧种",
+        "Ozon Global"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-132"
+      }
+    },
+    {
+      "id": "entity-133",
+      "standard": "NVIDIA L40S",
+      "misnomers": [
+        "L40S",
+        "NVIDIA L40S",
+        "L40"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-133"
+      }
+    },
+    {
+      "id": "entity-134",
+      "standard": "NVIDIA L20",
+      "misnomers": [
+        "L20",
+        "NVIDIA L20"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-134"
+      }
+    },
+    {
+      "id": "entity-135",
+      "standard": "齐鲁云采",
+      "misnomers": [
+        "齐鲁云采",
+        "齐鲁云产"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-135"
+      }
+    },
+    {
+      "id": "entity-136",
+      "standard": "广联达 (Glodon)",
+      "misnomers": [
+        "广联达",
+        "Glodon"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-136"
+      }
+    },
+    {
+      "id": "entity-137",
+      "standard": "妙手ERP",
+      "misnomers": [
+        "妙手",
+        "妙手ERP"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-137"
+      }
+    },
+    {
+      "id": "entity-138",
+      "standard": "旺店通",
+      "misnomers": [
+        "旺店通",
+        "WDT"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-138"
+      }
+    },
+    {
+      "id": "entity-139",
+      "standard": "Capgemini (凯捷)",
+      "misnomers": [
+        "凯捷",
+        "Capgemini"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-139"
+      }
+    },
+    {
+      "id": "entity-140",
+      "standard": "汉得信息",
+      "misnomers": [
+        "汉得",
+        "汉得信息"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-140"
       }
     }
   ],
