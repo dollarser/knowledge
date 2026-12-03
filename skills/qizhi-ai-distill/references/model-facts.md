@@ -1406,6 +1406,17 @@
 - note：上海汉得信息技术股份有限公司，主营 IT 咨询、ERP 实施与企业数字化产品。DB189 第 4359 行提及。
 - 官方来源："https://www.hand-china.com"
 
+## Firecrawl
+
+- ID：`entity-141`
+- 调研时间：2026-12-03
+- 来源记录：official_identity_and_scope_verified
+
+- category：AI 数据抓取与网页转 Markdown 工具
+- note：开源网页抓取与结构化提取引擎，提供 API 与 MCP 服务，常用于为大模型和知识库采集网页数据。DB195 弹幕第 820 行提及。
+- 官方来源："https://www.firecrawl.dev"
+- 官方来源："https://github.com/firecrawl/firecrawl"
+
 ## 已合并实体 ID
 
 - `entity-107` → `entity-008`

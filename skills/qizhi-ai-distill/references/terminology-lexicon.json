@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "version": "3.0.0",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "usage_policy": {
     "mode": "candidate_only",
     "automatic_replacement": false,
@@ -64,7 +64,10 @@
         "Workbot",
         "workbuddy",
         "workbody",
-        "workbuudy"
+        "workbuudy",
+        "WorkBot",
+        "LogBody",
+        "Ocubate"
       ],
       "context_required": true,
       "verification_status": "candidate_requires_per_occurrence_confirmation",
@@ -270,7 +273,9 @@
       "misnomers": [
         "code叉",
         "Codex叉",
-        "code x"
+        "code x",
+        "科色",
+        "车色"
       ],
       "context_required": true,
       "verification_status": "candidate_requires_per_occurrence_confirmation",
@@ -649,7 +654,8 @@
         "千问3点8",
         "千问三点八",
         "千问3点5",
-        "千问三点五"
+        "千问三点五",
+        "千梦"
       ],
       "context_required": true,
       "verification_status": "verified",
@@ -2222,6 +2228,22 @@
       "facts_ref": {
         "file": "model-facts.json",
         "entity_id": "entity-140"
+      }
+    },
+    {
+      "id": "entity-141",
+      "standard": "Firecrawl",
+      "misnomers": [
+        "firecrawl",
+        "Firecrawl",
+        "FireCrawl"
+      ],
+      "context_required": true,
+      "verification_status": "verified_entity",
+      "auto_apply": false,
+      "facts_ref": {
+        "file": "model-facts.json",
+        "entity_id": "entity-141"
       }
     }
   ],

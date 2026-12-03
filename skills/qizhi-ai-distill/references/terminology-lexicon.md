@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | GPT-6 Astra | Astra, GPT6 Astra, GPT-6 Astra, 阿斯特拉, GPT Astra | `entity-001` |
 | GPT-6.1 Sol | Soul 6.1, Sol 6.1, GPT-6.1 Sol, GPT6.1 Sol, Sol6.1, Soul6.1, GPT 6.1, GPT-6.1 | `entity-002` |
-| WorkBuddy | Workbody, Work body, 我个巴迪, Work Buddy, WorkBuddy, 沃克巴蒂, 沃克巴的, Moco Body, Workbot, workbuddy, workbody, workbuudy | `entity-003` |
+| WorkBuddy | Workbody, Work body, 我个巴迪, Work Buddy, WorkBuddy, 沃克巴蒂, 沃克巴的, Moco Body, Workbot, workbuddy, workbody, workbuudy, WorkBot, LogBody, Ocubate | `entity-003` |
 | Seedance | Candice, Cense, Cdance, C-dance, C dance, 西单士, CDS, Cinema 2.5, Cinema2.5, Candice2.0, Candice2.5, Cdance2.0, Cdance2.5, CDNS, Cetus 2.5, Cetus2.5, C-dance 2.5, C Dance2.5, C Dance 2.5, SD, SD2.0, SD 2.0, SD2.5, SD 2.5, Seedance, Seedance 2.0, Seedance 2.5 | `entity-004` |
 | LiblibAI (哩布哩布) | 利普, 荔浦 | `entity-005` |
 | RunningHub | RunningCap, Running Cup, running hub | `entity-006` |
@@ -19,7 +19,7 @@
 | Claude Code | Cloud Code, CloudCode, cloud code | `entity-012` |
 | Claude API | Cloud API | `entity-013` |
 | BytePlus | ByPlus, By Plus | `entity-014` |
-| AI编程工具（Cursor / Codex，具体对象待确认） | code叉, Codex叉, code x | `entity-015` |
+| AI编程工具（Cursor / Codex，具体对象待确认） | code叉, Codex叉, code x, 科色, 车色 | `entity-015` |
 | TRAE | Tree, TreeWork, 特雷 | `entity-016` |
 | ComfyUI | 康菲微, 康复 UI, 康飞UI, 康复UI, confui, ConfUI | `entity-017` |
 | n8n | N八N, N8N, n八n | `entity-018` |
@@ -40,7 +40,7 @@
 | Alibaba Cloud Code | 阿里Code国际版, 阿里Code, 通义灵码国际版, Open Code, open code | `entity-033` |
 | GlowVideo | Glow, glow, Glow视频, GlowVideo, glow video | `entity-034` |
 | Harness² | HoneyScript, Honest Tool, Harnes Square, 哈密斯平方, Harness Square, Harness2 | `entity-035` |
-| Qwen 3.8 / Qwen 3.5 | 千问3点8, 千问三点八, 千问3点5, 千问三点五 | `entity-036` |
+| Qwen 3.8 / Qwen 3.5 | 千问3点8, 千问三点八, 千问3点5, 千问三点五, 千梦 | `entity-036` |
 | LangChain | long chain, LongChain, longchain, 龙链 | `entity-037` |
 | Hermes Agent | Harmless, Hormis Agent, Hermes, HoneyS, Honey S, Hermes-Agent, 哈密斯 | `entity-038` |
 | GrillMe | Grill, GrillMe, Breal, BrealMe, J-R-I-L-L, Gorilla Me, grow me | `entity-039` |
@@ -137,6 +137,7 @@
 | 旺店通 | 旺店通, WDT | `entity-138` |
 | Capgemini (凯捷) | 凯捷, Capgemini | `entity-139` |
 | 汉得信息 | 汉得, 汉得信息 | `entity-140` |
+| Firecrawl | firecrawl, Firecrawl, FireCrawl | `entity-141` |
 
 ## 容易混淆的口播
 

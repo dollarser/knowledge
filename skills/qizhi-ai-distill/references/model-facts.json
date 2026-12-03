@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "provenance": {
     "origin": "Existing official research, confirmed by user in this chat; migrated without new factual verification.",
     "source_documents": [
@@ -1930,6 +1930,20 @@
       ],
       "source_attachment_status": "official_identity_and_scope_verified",
       "last_research_at": "2026-12-02"
+    },
+    {
+      "id": "entity-141",
+      "name": "Firecrawl",
+      "research_assertions": {
+        "category": "AI 数据抓取与网页转 Markdown 工具",
+        "note": "开源网页抓取与结构化提取引擎，提供 API 与 MCP 服务，常用于为大模型和知识库采集网页数据。DB195 弹幕第 820 行提及。"
+      },
+      "official_sources": [
+        "https://www.firecrawl.dev",
+        "https://github.com/firecrawl/firecrawl"
+      ],
+      "source_attachment_status": "official_identity_and_scope_verified",
+      "last_research_at": "2026-12-03"
     }
   ],
   "merged_entity_ids": {
